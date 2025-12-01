@@ -7,7 +7,7 @@
 
 import Foundation
 
-// MARK: - Codable models for Unsplash API
+//Codable models for Unsplash API
 
 struct UnsplashSearchResponse: Codable {
     let results: [UnsplashPhoto]
